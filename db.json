@@ -1,0 +1,181 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "admin@gmail.com",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "email": "s8@gmail.com",
+      "password": "123",
+      "role": "student"
+    },
+    {
+      "id": "u3",
+      "email": "s9@gmail.com",
+      "password": "123",
+      "role": "student"
+    },
+    {
+      "id": "u4",
+      "email": "s10@gmail.com",
+      "password": "123",
+      "role": "student"
+    },
+    {
+      "id": "u5",
+      "email": "t8@gmail.com",
+      "password": "123",
+      "role": "teacher"
+    },
+    {
+      "id": "u6",
+      "email": "t9@gmail.com",
+      "password": "123",
+      "role": "teacher"
+    },
+    {
+      "id": "u7",
+      "email": "t10@gmail.com",
+      "password": "123",
+      "role": "teacher"
+    },
+    {
+      "id": "u8",
+      "email": "p8@gmail.com",
+      "password": "123",
+      "role": "parent"
+    },
+    {
+      "id": "u9",
+      "email": "p9@gmail.com",
+      "password": "123",
+      "role": "parent"
+    },
+    {
+      "id": "u10",
+      "email": "p10@gmail.com",
+      "password": "123",
+      "role": "parent"
+    },
+    {
+      "id": "d214",
+      "email": "kamal@gmail.com",
+      "password": "123",
+      "role": "student"
+    }
+  ],
+  "classes": [
+    {
+      "id": "c1",
+      "className": "Class 8"
+    },
+    {
+      "id": "c2",
+      "className": "Class 9"
+    },
+    {
+      "id": "c3",
+      "className": "Class 10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec1",
+      "classId": "c1",
+      "sectionName": "Section A"
+    },
+    {
+      "id": "sec2",
+      "classId": "c2",
+      "sectionName": "Section B"
+    },
+    {
+      "id": "sec3",
+      "classId": "c3",
+      "sectionName": "Section C"
+    }
+  ],
+  "students": [
+    {
+      "id": "s1",
+      "userId": "u2",
+      "parentId": "p1",
+      "name": "Student Eight",
+      "classId": "c1",
+      "sectionId": "sec1"
+    },
+    {
+      "id": "s2",
+      "userId": "u3",
+      "parentId": "p2",
+      "name": "Student Nine",
+      "classId": "c2",
+      "sectionId": "sec2"
+    },
+    {
+      "id": "s3",
+      "userId": "u4",
+      "parentId": "p3",
+      "name": "Student Ten",
+      "classId": "c3",
+      "sectionId": "sec3"
+    },
+    {
+      "id": "7461",
+      "name": "kamal",
+      "userId": "d214",
+      "classId": "c3",
+      "sectionId": "sec3",
+      "parentId": null
+    }
+  ],
+  "parents": [
+    {
+      "id": "p1",
+      "userId": "u8",
+      "name": "Parent of Eight",
+      "studentId": "s1"
+    },
+    {
+      "id": "p2",
+      "userId": "u9",
+      "name": "Parent of Nine",
+      "studentId": "s2"
+    },
+    {
+      "id": "p3",
+      "userId": "u10",
+      "name": "Parent of Ten",
+      "studentId": "s3"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "t1",
+      "userId": "u5",
+      "name": "Teacher 8",
+      "email": "t8@gmail.com",
+      "subject": "Math",
+      "classId": "c1"
+    },
+    {
+      "id": "t2",
+      "userId": "u6",
+      "name": "Teacher 9",
+      "email": "t9@gmail.com",
+      "subject": "Science",
+      "classId": "c2"
+    },
+    {
+      "id": "t3",
+      "userId": "u7",
+      "name": "Teacher 10",
+      "email": "t10@gmail.com",
+      "subject": "English",
+      "classId": "c3"
+    }
+  ]
+}

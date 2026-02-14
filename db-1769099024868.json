@@ -1,0 +1,136 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Kamal Uddin",
+      "email": "kamal@gmail.com",
+      "_class": "Class 10",
+      "roll": "ST101",
+      "grade": "A"
+    },
+    {
+      "id": "4456",
+      "name": "Abir Hasan",
+      "email": "student@mail.com",
+      "_class": "Class 10",
+      "roll": "105",
+      "grade": "A"
+    },
+    {
+      "id": "96c6",
+      "name": "Rahim",
+      "email": "rahim@mail.com",
+      "roll": "23",
+      "_class": "Class 10",
+      "grade": "B"
+    },
+    {
+      "id": "4731",
+      "name": "Harun",
+      "email": "harun@mail.com",
+      "roll": "32",
+      "_class": "Class 10",
+      "grade": "A"
+    },
+    {
+      "id": "ba72",
+      "name": "Mahin",
+      "roll": "44",
+      "_class": "Class 10",
+      "grade": "B"
+    },
+    {
+      "id": "19d9",
+      "name": "Karim",
+      "roll": "77",
+      "_class": "Class 9",
+      "grade": "B"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "email": "admin@gmail.com",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "email": "teacher@gmail.com",
+      "password": "teacher",
+      "role": "teacher"
+    },
+    {
+      "id": "u3",
+      "email": "student@gmail.com",
+      "password": "student",
+      "role": "student"
+    },
+    {
+      "id": "u4",
+      "email": "parent@gmail.com",
+      "password": "parent",
+      "role": "parent"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "1",
+      "name": "Mr. Rahim",
+      "subject": "Mathematics",
+      "contact": "018********"
+    },
+    {
+      "id": "2",
+      "name": "Mr. Kopper",
+      "subject": "English",
+      "contact": "018********"
+    },
+    {
+      "id": "9283",
+      "name": "MST Sultana",
+      "subject": "Science",
+      "contact": "019********"
+    }
+  ],
+  "classes": [
+    {
+      "id": "1",
+      "className": "Class 10-A",
+      "room": "A1",
+      "teacherId": "1"
+    },
+    {
+      "id": "4b2f",
+      "className": "Class 8",
+      "section": "A",
+      "totalStudents": "10"
+    },
+    {
+      "id": "fe39",
+      "className": "Class 9",
+      "section": "A",
+      "totalStudents": "10"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "courseCode": "MAT101",
+      "courseName": "Mathematics",
+      "teacher": "Mr. Rahim"
+    },
+    {
+      "id": "b14b",
+      "courseCode": "#EENG203",
+      "courseName": "English",
+      "teacher": "Mr karim"
+    },
+    {
+      "id": "d9d7",
+      "courseCode": "#BAN",
+      "courseName": "Bangla",
+      "teacher": "Najimuddin"
+    }
+  ]
+}
